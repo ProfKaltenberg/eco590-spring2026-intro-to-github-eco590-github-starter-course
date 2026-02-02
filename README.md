@@ -1,4 +1,17 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/sxWkgh75)
+
+## What I learned so far:
+- GitHub is used to store and track project files
+- Repositories are similar project folders
+- Commits is what save changes
+- README files are created to help explain what a project is about
+
+## What I’m still a little confused about:
+- When to use branches vs just committing to main (probably have to try it out first)
+
+## Thoughts
+Overall I think I'm starting to understand GitHub still a little confusing but that's with everything new
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
@@ -6,9 +19,6 @@
 The goal of this course is to give you a brief introduction to GitHub. We’ll also provide you with materials for further learning and a few ideas to get you started on our platform. 🚀
 
 ## :octocat: Git and GitHub
-
--HELLO IDK WHAT I'M DOING
-
 
 Git is a **distributed Version Control System (VCS)**, which means it is a useful tool for easily tracking changes to your code, collaborating, and sharing. With Git you can track the changes you make to your project so you always have a record of what you’ve worked on and can easily revert back to an older version if need be. It also makes working with others easier—groups of people can work together on the same project and merge their changes into one final source!
 
