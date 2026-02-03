@@ -1,3 +1,17 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/sxWkgh75)
+
+## What I learned so far:
+- GitHub is used to store and track project files
+- Repositories are similar project folders
+- Commits is what save changes
+- README files are created to help explain what a project is about
+
+## What I’m still a little confused about:
+- When to use branches vs just committing to main (probably have to try it out first)
+
+## Thoughts
+Overall I think I'm starting to understand GitHub still a little confusing but that's with everything new
+
 # :wave: The Basics of GitHub 
 
 ## 🤓 Course overview and learning outcomes 
